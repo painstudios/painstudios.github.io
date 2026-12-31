@@ -207,7 +207,7 @@ section{scroll-margin-top:16px}
 const t=document.getElementById("rtrack");
 for(let n=0;n<R.length;n++){const [name,land,text]=R[n%5],f=document.createElement("figure");if(n>4)f.setAttribute("aria-hidden","true");
 f.innerHTML='<div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote></blockquote><figcaption><b></b><span></span></figcaption>';
-f.querySelector("blockquote").textContent=text;f.querySelector("b").textContent=name;f.querySelector("span").textContent=land+" · Fiverr review";t.append(f)}})();
+f.querySelector("blockquote").textContent=text;f.querySelector("b").textContent=name;f.querySelector("span").textContent=land;t.append(f)}})();
 </script></section>
 
 <section id="faq"><h2>Your <span class="k">questions</span></h2>
